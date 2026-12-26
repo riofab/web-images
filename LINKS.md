@@ -1,8 +1,8 @@
 # 最新アップロード画像一覧
 
-### 202612/032026-12-26 185347.jpg
+### 202612/032026-12-26185347.jpg
 ```markdown
-![](https://cdn.jsdelivr.net/gh/riofab/web-images@main/202612/032026-12-26%20185347.jpg)
+![](https://cdn.jsdelivr.net/gh/riofab/web-images@main/202612/032026-12-26185347.jpg)
 ```
 
 ### 202612/022026-12-26185309.jpg
